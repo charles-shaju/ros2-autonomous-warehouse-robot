@@ -4,7 +4,7 @@ A simulation-based autonomous mobile robot (AMR) project using **ROS 2 Jazzy, Ga
 
 This repository documents an incremental build of a warehouse robot: simulation environment → robot modelling → sensing and control → mapping/localization → autonomous navigation → C++ mission management.
 
-> **Status:** In development. The warehouse environment launches locally, including shelves, boxes and a physical ground-plane fix. Cross-machine portability of the GUI-saved Fuel model paths is still being worked on.
+> **Status:** In development. The populated warehouse and custom AMR run locally; motor motion was demonstrated, tilt corrected, and ground collision was aligned at Z=0.125 m. A final driving/odometry recheck and cross-machine portability work remain.
 
 ## Technology
 
@@ -27,7 +27,7 @@ Each lesson covers **WHAT**, **WHY**, **HOW**, practical commands, verification,
 | 01 | [Workspace and package setup](docs/01-workspace-setup.md) | Documented |
 | 02 | [Warehouse environment — building, shelves, boxes, physics and launch](docs/02-warehouse-environment.md) | Working locally; portability follow-up |
 | 03 | [Robot description using Xacro — links, joints, RViz and Gazebo spawning](docs/03-robot-description.md) | Completed locally; documented |
-| 04 | ros2_control integration | Planned |
+| 04 | [Motor control, differential drive, odometry and Gazebo physics troubleshooting](docs/04-ros2-control.md) | Motion tested; floor fixed; final motion regression pending |
 | 05 | SLAM mapping | Planned |
 | 06 | AMCL localization | Planned |
 | 07 | Nav2 autonomous navigation | Planned |
@@ -53,7 +53,8 @@ warehouse_ws/
 ├── docs/
 │   ├── 01-workspace-setup.md
 │   ├── 02-warehouse-environment.md
-│   └── 03-robot-description.md
+│   ├── 03-robot-description.md
+│   └── 04-ros2-control.md
 └── README.md
 ```
 
