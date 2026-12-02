@@ -26,7 +26,7 @@ Each lesson covers **WHAT**, **WHY**, **HOW**, practical commands, verification,
 |---|---|---|
 | 01 | [Workspace and package setup](docs/01-workspace-setup.md) | Documented |
 | 02 | [Warehouse environment — building, shelves, boxes, physics and launch](docs/02-warehouse-environment.md) | Working locally; portability follow-up |
-| 03 | Robot description and sensors | Planned |
+| 03 | [Robot description using Xacro — links, joints, RViz and Gazebo spawning](docs/03-robot-description.md) | Completed locally; documented |
 | 04 | ros2_control integration | Planned |
 | 05 | SLAM mapping | Planned |
 | 06 | AMCL localization | Planned |
@@ -52,7 +52,8 @@ warehouse_ws/
 │   └── warehouse_missions/
 ├── docs/
 │   ├── 01-workspace-setup.md
-│   └── 02-warehouse-environment.md
+│   ├── 02-warehouse-environment.md
+│   └── 03-robot-description.md
 └── README.md
 ```
 
